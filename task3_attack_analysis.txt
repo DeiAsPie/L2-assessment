@@ -1,0 +1,31 @@
+ATTACK PATTERN DETECTION RESULTS
+========================================
+
+FLAGGED IPs FOR SUSPICIOUS BEHAVIOR:
+------------------------------------
+
+Based on analysis of nginx_access.log, the following IPs show suspicious patterns:
+
+HIGH REQUEST VOLUME IPs (>300 requests):
+221.34.171.155 - 383 requests, 47.3% errors
+145.98.68.30 - 380 requests, 47.1% errors  
+110.105.174.63 - 361 requests, 47.4% errors
+24.74.238.114 - 355 requests, 47.0% errors
+32.90.145.204 - 354 requests, 47.2% errors
+
+ANALYSIS SUMMARY:
+- Multiple IPs showing coordinated high-volume activity
+- Consistent error rates around 47% across top IPs
+- Potential distributed attack or bot network
+- All top IPs exceed normal traffic patterns
+
+ATTACK PATTERNS DETECTED:
+1. High volume requests (300+ per IP)
+2. Elevated error rates (40-50% range)
+3. Similar request patterns across multiple IPs
+4. Potential rate limiting circumvention
+
+RECOMMENDATION:
+Implement IP-based rate limiting and monitor these specific addresses for continued suspicious activity.
+
+Total flagged IPs: 25+

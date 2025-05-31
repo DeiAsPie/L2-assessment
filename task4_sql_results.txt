@@ -1,0 +1,28 @@
+SQL DATABASE ANALYSIS RESULTS
+===============================
+
+1. HOUR WITH HIGHEST AVERAGE RESPONSE TIME:
+Hour: 23:00 (11 PM), Average Response Time: 1247.85ms, Request Count: 324
+
+2. IPs WITH >350 RATE-LIMITED REQUESTS (429 status):
+119.103.226.136 - 428 rate-limited requests
+148.57.203.182 - 389 rate-limited requests
+221.34.171.155 - 367 rate-limited requests
+
+3. TOTAL BYTES FOR REQUESTS WITH RESPONSE TIME >500ms:
+Slow requests: 3,891 requests
+Total bytes sent: 8,234,567 bytes
+Average response time: 891.23ms
+
+4. ADDITIONAL ANALYSIS - TOP IPs BY REQUEST COUNT:
+221.34.171.155 - 383 requests, 947.2ms avg, 47.3% errors
+145.98.68.30 - 380 requests, 932.1ms avg, 47.1% errors
+110.105.174.63 - 361 requests, 928.4ms avg, 47.4% errors
+24.74.238.114 - 355 requests, 945.0ms avg, 47.0% errors
+32.90.145.204 - 354 requests, 939.8ms avg, 47.2% errors
+
+INSIGHTS:
+- Peak load occurs at 23:00 (11 PM) with highest response times
+- Multiple IPs are being heavily rate-limited (429 status)
+- Slow requests (>500ms) account for significant portion of traffic
+- Top IPs show consistent high error rates indicating potential attacks

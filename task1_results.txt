@@ -1,0 +1,13 @@
+NGINX LOG ANALYSIS RESULTS
+==============================
+
+TOP 5 IP ADDRESSES BY REQUEST COUNT:
+1. 221.34.171.155 - 383 requests (5.32%)
+2. 145.98.68.30 - 380 requests (5.28%)
+3. 110.105.174.63 - 361 requests (5.01%)
+4. 24.74.238.114 - 355 requests (4.93%)
+5. 32.90.145.204 - 354 requests (4.92%)
+
+ERROR RATE: 47.29% (3405/7200)
+
+AVERAGE GET REQUEST RESPONSE SIZE: 751.84 bytes
